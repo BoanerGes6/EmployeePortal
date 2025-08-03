@@ -1,0 +1,53 @@
+@charset "UTF-8";
+
+.dashBoardContainer {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 1180px;
+}
+
+.deactivateEmployeeContainer {
+	background-color: #1F2552;
+	width: 850px;
+	height: 500px;
+	border-radius: 20px;
+	padding: 10px;
+	padding-left: 20px;
+	padding-right: 20px;
+	box-shadow: 10px 10px 15px rgba(0,0,0,0.5);
+}
+
+.searchContainer {
+	position: absolute;
+	top: 20px;
+	left: 760px;
+}
+.searchBtn {
+	background-color: #1F2552;
+	width: 85px;
+	height: 35px;
+	font-size: 16px;
+	border-radius: 5px;
+}
+.search-feild {
+	font-family: sans-serif;
+	color: black;
+	font-size: 18px;
+	background-color: transparent;
+	border: none;
+	border-bottom: 2px solid #1F2552;
+	padding-left: 5px;
+	width: 180px;
+}
+.search-feild:focus {
+	outline: none;
+	background-color: transparent;
+}
+.search-feild:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+  -webkit-text-fill-color: white !important;
+  background-color: transparent !important;
+  transition: background-color 5000s ease-in-out 0s;
+  caret-color: white;
+}
