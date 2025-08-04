@@ -67,13 +67,13 @@
 							<label>Department:</label>
 							<select class="department" id="department">
 								<option value="select">select</option>
-								<option value="assistantProgrammer">Assistant Programmer</option>
+								<option value="Assistant Programmer">Assistant Programmer</option>
 								<option value="Programmer">Programmer</option>
-								<option value="programmingTeamLeader">Programming Team Leader</option>
-								<option value="assistantTech">Assistant Technical</option>
-								<option value="techical">Technical</option>
-								<option value="technicalTeamLeader">Technical Team Leader</option>
-								<option value="manager">Manager</option>
+								<option value="Programming TeamLeader">Programming Team Leader</option>
+								<option value="Assistant Tech">Assistant Technical</option>
+								<option value="Techical">Technical</option>
+								<option value="Technical TeamLeader">Technical Team Leader</option>
+								<option value="Manager">Manager</option>
 							</select>
 						</div>
 						<div>

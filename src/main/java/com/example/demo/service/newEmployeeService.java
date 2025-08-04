@@ -1,10 +1,13 @@
 package com.example.demo.service;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
+import com.example.demo.model.deactivateEmployee;
 import com.example.demo.model.newEmployee;
 import com.example.demo.repositories.newEmployeeRepository;
 
@@ -39,4 +42,7 @@ public class newEmployeeService {
 		return ResponseEntity.status(HttpStatus.CREATED).body(saved);
 	}
 
+	public List<deactivateEmployee> getEmployeeSummaries() {
+		return newEmployeeRepo.fetchEmployeeSummaries();
+	}
 }

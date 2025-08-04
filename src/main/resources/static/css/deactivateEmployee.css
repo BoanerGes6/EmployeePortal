@@ -9,19 +9,16 @@
 
 .deactivateEmployeeContainer {
 	background-color: #1F2552;
-	width: 850px;
-	height: 500px;
+	width: 990px;
+	height: 520px;
 	border-radius: 20px;
-	padding: 10px;
-	padding-left: 20px;
-	padding-right: 20px;
 	box-shadow: 10px 10px 15px rgba(0,0,0,0.5);
 }
 
 .searchContainer {
 	position: absolute;
 	top: 20px;
-	left: 760px;
+	left: 810px;
 }
 .searchBtn {
 	background-color: #1F2552;
@@ -50,4 +47,38 @@
   background-color: transparent !important;
   transition: background-color 5000s ease-in-out 0s;
   caret-color: white;
+}
+
+.table {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	font-family: sans-serif;
+	border: 1px solid #1F2552;
+	border-top-left-radius: 20px;
+  	border-top-right-radius: 20px;
+}
+.table thead tr:first-child td:first-child {
+  border-top-left-radius: 20px;
+}
+.table thead tr:first-child td:last-child {
+  border-top-right-radius: 20px;
+}
+.table thead tr,
+.table thead td {
+	color: white;
+	font-size: 16px;
+}
+
+.table td,
+.table tr {
+  width: 150px;
+  height: 30px;       /* Set row height */
+  padding: 2px;      /* Optional: adds spacing inside cells */
+  text-align: center; /* Optional: centers text */
+}
+
+.table tbody td,
+.table tbody tr {
+ background-color: #c4c2c0;
 }
