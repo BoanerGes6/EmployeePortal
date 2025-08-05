@@ -45,4 +45,19 @@ public class newEmployeeService {
 	public List<deactivateEmployee> getEmployeeSummaries() {
 		return newEmployeeRepo.fetchEmployeeSummaries();
 	}
+	
+	public ResponseEntity<List<deactivateEmployee>> getSearchEmployee(String query) {
+		List<deactivateEmployee> collectEmp;	
+		
+		if (newEmployeeRepo.existsByEmployeeID(query)) {
+			deactivateEmployee emp = newEmployeeRepo.fetchByEmployeeID(query);
+			collectEmp = emp != null ? List.of(emp) : List.of();
+		} else {
+			collectEmp = newEmployeeRepo.fetchByNameContainingIgnoreCase(query);
+		}
+		System.out.println(collectEmp);
+		return collectEmp.isEmpty() ?
+				ResponseEntity.status(HttpStatus.NOT_FOUND).body(collectEmp)
+				: ResponseEntity.ok(collectEmp);
+	}
 }

@@ -16,7 +16,7 @@ function tableRender(data) {
 		const row = document.createElement("tr");
 		const joinDate = employee.date+'/'+employee.month+'/'+employee.year;
 		const salary = parseFloat(employee.basicSalary) + parseFloat(employee.medicalExpence);
-		console.log(salary);
+
 		row.innerHTML = `
 			<td>${employee.employeeID}</td>
 			<td>${employee.name}</td>
@@ -29,9 +29,26 @@ function tableRender(data) {
 	});
 }
 
-function searchEmp(){
-	const searchBy = document.getElementById('searchFeild');
+document.getElementById('search').addEventListener('submit', function(event) {
+	event.preventDefault();
 	
-	console.log(searchBy.value);
-	searchBy.value = '';
-}
+	const searchFeild = document.getElementById('searchFeild');
+	const query = searchFeild.value.trim();
+	
+	if (query === "") return;
+	
+	fetch(`/data/searchBy?query=${encodeURIComponent(query)}`)
+	.then(response => response.json())
+	.then(data => {
+		console.log("data => ",data);
+		
+		if (data.length === 0) {
+			tableBody.innerHTML = `<tr><td colspan="6" style="text-align:center;">No employee found</td></tr>`;
+		} else {
+			tableRender(data);
+		}
+		
+		searchFeild.value='';
+	})
+	.catch(error => alert(error.message))
+})

@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.example.demo.model.deactivateEmployee;
@@ -30,5 +31,10 @@ public class restController {
 	@GetMapping("/allEmployee")
 	public List<deactivateEmployee> getEmployeeSummary() {
 		return newEmpService.getEmployeeSummaries();
+	}
+	
+	@GetMapping("/searchBy")
+	public ResponseEntity<List<deactivateEmployee>> getSearchEmployee(@RequestParam("query") String query) {
+		return newEmpService.getSearchEmployee(query);
 	}
 }

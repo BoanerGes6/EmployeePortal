@@ -39,10 +39,12 @@
 			<button type="button" class="defaultBtn" onclick="window.location.href='/WFHApproval';">Work from home Approval</button>
 		</div>	
 		<div class = "dashBoardContainer">
-			<div class="searchContainer">
-				<input type="text" id="searchFeild" class="search-feild">
-				<button type="button" class="defaultBtn searchBtn" onclick="searchEmp()">Search</button>
-			</div>
+			<form id="search">
+				<div class="searchContainer">
+					<input type="text" id="searchFeild" class="search-feild">
+					<button type="submit" class="defaultBtn searchBtn">Search</button>
+				</div>
+			</form>
 			<div class="deactivateEmployeeContainer">
 				<table border="1" class="table">
 					<thead>
